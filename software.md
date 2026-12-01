@@ -4,6 +4,7 @@ layout: default
 ---
 
 ### In-Person
+- "Recyclability Evaluation of Asphalt Millings with Geosynthetic Interlayer Remnants for Pavement Base Course Applications", ASCE CECON 2026 Conference, Corpus Christi, TX, USA, **September 2026**
 - "Cracking Characteristics of Geosynthetic-Reinforced Asphalt Using DIC", Aligarh Muslim University (AMU), Aligarh, India, **November 2025**
 - "Advances in Asphalt Reinforcement with Geosynthetics", Indian Institute of Technology (IIT) Delhi, India, **July 2025**
 - "Recyclability Evaluation of Asphalt Millings with Paving Interlayers", Indian Institute of Technology (IIT) Bombay, India, **December 2024**
