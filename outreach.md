@@ -11,6 +11,10 @@ Testing, and Field Applications”</b>. <em>Geosynthetics Conference, 2027</em>
 </p>
 
 <p>
+  2026: <b>Technical Session Chair, “Roads and Railroads”</b>. <em>13 ICG, 2026</em>
+</p>
+
+<p>
   2024 - Present: <b>ASCE Texas YM Committee Representative, Austin, Texas, USA</b>. <em>American Society of Civil Engineers (ASCE)</em>
 </p>
 
