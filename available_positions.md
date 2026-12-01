@@ -6,6 +6,15 @@ layout: default
 <h2>Academic Achievements</h2>
 
 <p>
+  <b>M.R. Mitchell Student Presentation Forum Award</b>.
+  <em>
+    <a href="https://www.astm.org/" target="_blank">
+      ASTM International
+    </a>
+  </em>, 2026
+</p>
+
+<p>
   <b>Graduate Student Assembly (GSA) Travel Award</b>.
   <em>
     <a href="https://www.utexas.edu/" target="_blank">
